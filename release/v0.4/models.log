@@ -1,0 +1,5 @@
+PASS: cafe 6 permutations + stale data + step replay + duplicate inputs; Intent 4 keys + arrival + route + retries.
+PASS: 63 configurations x 6 input orders = 378 paths; 1 solution per device, save/restore, reset, duplicate, all book rows.
+PASS: 27 civic device configurations, actual touch handlers, two back pops
+PASS: both lanes, safe recovery, immunity, guided walk, inactive UI, two crossings, horn and crossing reward
+PASS: 36 old/fixed outputs, 49 code explanations, basics, example toggles, return paths, first visits and reset

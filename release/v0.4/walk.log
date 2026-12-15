@@ -1,0 +1,129 @@
+Captured fresh
+Captured coffee-talk
+Captured coffee-order
+Captured lesson-1
+Captured read-1
+Captured coffee-trace
+Captured coffee-retry
+PASS district 0 cafe 0 delivery 0 lab -1 bits 0
+Captured coffee-repair
+Captured coffee-repeat
+PASS district 0 cafe 1 delivery 0 lab -1 bits 0
+Captured coffee-open
+PASS district 0 cafe 3 delivery 0 lab -1 bits 0
+Captured talk-2
+Captured street-2
+Captured device-2
+Captured fault-2
+Captured lesson-2
+Captured hint
+Captured draft-2
+Captured wrong-2
+PASS district 0 cafe 3 delivery 0 lab 1 bits 0
+Captured code-2
+Captured live-2
+Captured repeat-2
+PASS district 0 cafe 3 delivery 0 lab 1 bits 1
+Captured restore-2
+Captured pass-2
+PASS district 2 cafe 3 delivery 0 lab -1 bits 0
+Captured talk-3
+Captured street-3
+Captured device-3
+Captured fault-3
+Captured lesson-3
+Captured read-3
+Captured intent-fault
+Captured misroute
+PASS district 2 cafe 3 delivery 0 lab -1 bits 0
+Captured mapping
+Captured book
+PASS district 2 cafe 3 delivery 1 lab -1 bits 0
+Captured delivery-open
+PASS district 2 cafe 3 delivery 3 lab -1 bits 0
+Captured talk-4
+Captured street-4
+Captured device-4
+Captured fault-4
+Captured lesson-4
+Captured compare-4
+Captured read-4
+Captured code-4
+Captured live-4
+Captured timer
+PASS district 2 cafe 3 delivery 3 lab 3 bits 3
+Captured pass-4
+PASS district 10 cafe 3 delivery 3 lab -1 bits 0
+Captured talk-5
+Captured street-5
+Captured device-5
+Captured fault-5
+Captured lesson-5
+Captured compare-5
+Captured read-5
+Captured code-5
+Captured live-5
+Captured layout
+PASS district 10 cafe 3 delivery 3 lab 4 bits 5
+Captured pass-5
+PASS district 26 cafe 3 delivery 3 lab -1 bits 0
+Captured talk-6
+Captured street-6
+Captured device-6
+Captured fault-6
+Captured lesson-6
+Captured compare-6
+Captured read-6
+Captured code-6
+Captured live-6
+Captured shelf
+PASS district 26 cafe 3 delivery 3 lab 5 bits 3
+Captured pass-6
+PASS district 58 cafe 3 delivery 3 lab -1 bits 0
+Captured talk-7
+Captured street-7
+Captured device-7
+Captured fault-7
+Captured lesson-7
+Captured compare-7
+Captured read-7
+Captured code-7
+Captured live-7
+Captured menu
+PASS district 58 cafe 3 delivery 3 lab 6 bits 3
+Captured pass-7
+PASS district 122 cafe 3 delivery 3 lab -1 bits 0
+Captured talk-8
+Captured street-8
+Captured device-8
+Captured fault-8
+Captured lesson-8
+Captured compare-8
+Captured read-8
+Captured code-8
+Captured live-8
+Captured meter
+PASS district 122 cafe 3 delivery 3 lab 7 bits 3
+Captured pass-8
+PASS district 250 cafe 3 delivery 3 lab -1 bits 0
+Captured talk-9
+Captured street-9
+Captured device-9
+Captured fault-9
+Captured lesson-9
+Captured compare-9
+Captured read-9
+Captured code-9
+Captured live-9
+Captured split
+PASS district 250 cafe 3 delivery 3 lab 8 bits 3
+Captured stack
+Captured pass-9
+PASS district 506 cafe 3 delivery 3 lab -1 bits 0
+Captured east
+Captured map
+Captured revisit
+PASS district 506 cafe 3 delivery 3 lab -1 bits 0
+Captured finish
+PASS district 506 cafe 3 delivery 3 lab -1 bits 0
+PASS all nine lesson flags after relaunch

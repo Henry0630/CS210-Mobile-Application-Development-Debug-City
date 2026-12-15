@@ -1,0 +1,12 @@
+# Gradle / build output
+.gradle/
+build/
+app/build/
+*.iml
+.idea/
+local.properties
+captures/
+
+# OS
+.DS_Store
+Thumbs.db

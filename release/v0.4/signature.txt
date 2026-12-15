@@ -1,0 +1,52 @@
+release/v0.3/DebugCity-v0.3.apk
+APK SHA256 D23763B776DEBB833807ACD64AC7E36157C0A6B598FA5EE7468BCB9AFE3930A5
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Signer #1 certificate SHA-256 digest: e9c71d6a258ab1d7d20d71f95127473b063cb472088bca479de5cc1e689cd83d
+package: name='city.debug.demo' versionCode='3' versionName='0.3' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'26'
+targetSdkVersion:'36'
+launchable-activity: name='city.debug.demo.MainActivity'  label='' icon=''
+classes.dex AB2D19FFCC17BB0AB045B27DBB939B254F75353721982A0EB1F3DCF4788C5C23
+classes2.dex 75C2574564D4ECB59C303CE91F1CC6337C3FB3A1942A84C1C72366D3A75704B9
+classes3.dex 0D420E54F2A8BD8D903C2BA6A18D570553142B862AA5935375BFFC63EC1331CC
+classes4.dex 374A058D59DE5CB3B1314DC4832580A1FBF74B5FBA418B155496C541B0746F86
+
+release/v0.4/DebugCity-v0.4.apk
+APK SHA256 F210FA46B8893F08E890607D56766F76973FCE1848E769035EDCC19D9CDB75DB
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Signer #1 certificate SHA-256 digest: e9c71d6a258ab1d7d20d71f95127473b063cb472088bca479de5cc1e689cd83d
+package: name='city.debug.demo' versionCode='4' versionName='0.4' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'26'
+targetSdkVersion:'36'
+launchable-activity: name='city.debug.demo.MainActivity'  label='' icon=''
+classes.dex AB2D19FFCC17BB0AB045B27DBB939B254F75353721982A0EB1F3DCF4788C5C23
+classes2.dex 09B588471FDD0F30777236A9E1EA90E2B626DF7D69A337866762C7E7A69A6657
+classes3.dex A5C0383DF3ABD27B7D0F6C0B720E7B277048E04EBE6ED3FCB740B0111DD93CCF
+classes4.dex 374A058D59DE5CB3B1314DC4832580A1FBF74B5FBA418B155496C541B0746F86
+
+release/v0.4/DebugCity-v0.4-preview.apk
+APK SHA256 89DD9A8C0D65A5A7D611A40B7E0AF80EFE77BD835D1D865DD92FF0FB0E4F14C9
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Signer #1 certificate SHA-256 digest: e9c71d6a258ab1d7d20d71f95127473b063cb472088bca479de5cc1e689cd83d
+package: name='city.debug.demo.preview' versionCode='4' versionName='0.4' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'26'
+targetSdkVersion:'36'
+launchable-activity: name='city.debug.demo.MainActivity'  label='' icon=''
+classes.dex AB2D19FFCC17BB0AB045B27DBB939B254F75353721982A0EB1F3DCF4788C5C23
+classes2.dex 09B588471FDD0F30777236A9E1EA90E2B626DF7D69A337866762C7E7A69A6657
+classes3.dex A5C0383DF3ABD27B7D0F6C0B720E7B277048E04EBE6ED3FCB740B0111DD93CCF
+classes4.dex 374A058D59DE5CB3B1314DC4832580A1FBF74B5FBA418B155496C541B0746F86
+PASS DEX identical
+
